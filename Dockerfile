@@ -12,7 +12,7 @@ COPY packages/web/package.json ./packages/web/
 COPY packages/socket/package.json ./packages/socket/
 COPY packages/e2e/package.json ./packages/e2e/
 
-RUN --mount=type=cache,id=pnpm,target=/pnpm/store pnpm install --frozen-lockfile
+RUN --mount=type=cache,id=s/1dcbcef9-6ef4-4293-a33b-187e94156d5b-/pnpm/store,target=/pnpm/store pnpm install --frozen-lockfile
 
 COPY . .
 
