@@ -35,5 +35,7 @@ test("keeps the default look without branding", async ({ page }) => {
 
   await page.goto("/")
 
-  await expect(page.getByRole("img", { name: "Razzia" })).toBeVisible()
+  await expect(
+    page.getByRole("img", { name: "City Square Medical Group" }),
+  ).toBeVisible()
 })

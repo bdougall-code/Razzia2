@@ -6,7 +6,7 @@ import GithubIcon from "@razzia/web/components/GithubIcon"
 const Background = ({ children }: PropsWithChildren) => {
   const branding = getBranding()
   const logo = branding?.logo ?? defaultLogo
-  const appName = branding?.appName ?? "Razzia"
+  const appName = branding?.appName ?? "City Square Medical Group"
 
   return (
     <section className="relative flex min-h-dvh flex-col items-center justify-center">
@@ -31,7 +31,7 @@ const Background = ({ children }: PropsWithChildren) => {
       >
         <GithubIcon size={14} />
         {/* oxlint-disable-next-line no-undef */}
-        Razzia - v{__APP_VERSION__}
+        City Square Medical Group - v{__APP_VERSION__}
       </a>
     </section>
   )
