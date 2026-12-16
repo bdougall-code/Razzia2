@@ -3,7 +3,11 @@
 .git
 
 # gitignored / secrets - must never enter the build context
-config
+config/*
+!config/quizz/
+!config/quizz/*.json
+!config/branding/
+!config/branding/*
 .env
 .secrets
 release.json
