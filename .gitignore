@@ -1,5 +1,11 @@
 /node_modules
-/config
+/config/*
+!/config/quizz/
+!/config/quizz/*.json
+!/config/branding/
+!/config/branding/*
+/config/results/
+/config/media/
 .env
 .secrets
 release.json

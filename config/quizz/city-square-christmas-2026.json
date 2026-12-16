@@ -1,0 +1,329 @@
+{
+  "id": "31fNsPKngo33SMFZCW_D9",
+  "gameMode": "quiz",
+  "subject": "City Square Medical Group Christmas Quiz 2026",
+  "questions": [
+    {
+      "type": "single",
+      "question": "In the song 'The Twelve Days of Christmas', what is given on the fifth day?",
+      "category": "Christmas",
+      "answers": [
+        "Five gold rings",
+        "Five silver bells",
+        "Five French hens",
+        "Five turtle doves"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which country is widely credited with starting the tradition of the Christmas tree?",
+      "category": "Christmas",
+      "answers": [
+        "Germany",
+        "Norway",
+        "United Kingdom",
+        "United States"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "What meat is traditionally eaten for Christmas dinner in many UK homes?",
+      "category": "Christmas",
+      "answers": [
+        "Turkey",
+        "Beef",
+        "Lamb",
+        "Ham"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 15
+    },
+    {
+      "type": "single",
+      "question": "Which reindeer is known for having a red nose?",
+      "category": "Christmas",
+      "answers": [
+        "Dasher",
+        "Comet",
+        "Rudolph",
+        "Blitzen"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 15
+    },
+    {
+      "type": "single",
+      "question": "What is the day after Christmas Day called in the UK?",
+      "category": "Christmas",
+      "answers": [
+        "St Stephen's Day",
+        "Boxing Day",
+        "Twelfth Night",
+        "Advent Day"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 15
+    },
+    {
+      "type": "single",
+      "question": "What is the capital city of Scotland?",
+      "category": "General Knowledge",
+      "answers": [
+        "Glasgow",
+        "Aberdeen",
+        "Edinburgh",
+        "Inverness"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 15
+    },
+    {
+      "type": "single",
+      "question": "How many sides does a hexagon have?",
+      "category": "General Knowledge",
+      "answers": [
+        "Five",
+        "Six",
+        "Seven",
+        "Eight"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 15
+    },
+    {
+      "type": "single",
+      "question": "Which planet is known as the Red Planet?",
+      "category": "General Knowledge",
+      "answers": [
+        "Venus",
+        "Jupiter",
+        "Mercury",
+        "Mars"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 15
+    },
+    {
+      "type": "single",
+      "question": "Who wrote 'Romeo and Juliet'?",
+      "category": "General Knowledge",
+      "answers": [
+        "Charles Dickens",
+        "William Shakespeare",
+        "Jane Austen",
+        "George Orwell"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which ocean is the largest on Earth?",
+      "category": "General Knowledge",
+      "answers": [
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Pacific Ocean",
+        "Arctic Ocean"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "In the UK, what does NHS stand for?",
+      "category": "GP & Health",
+      "answers": [
+        "National Health Service",
+        "National Home Service",
+        "Northern Health System",
+        "National Hospital Scheme"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 15
+    },
+    {
+      "type": "single",
+      "question": "How many adult teeth does a typical adult have?",
+      "category": "GP & Health",
+      "answers": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "multi",
+      "question": "Which of these are recommended ways to reduce winter virus spread?",
+      "category": "GP & Health",
+      "answers": [
+        "Regular handwashing",
+        "Covering coughs/sneezes",
+        "Never opening windows",
+        "Staying home when unwell"
+      ],
+      "solutions": [
+        0,
+        1,
+        3
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "What does BMI stand for?",
+      "category": "GP & Health",
+      "answers": [
+        "Body Mass Index",
+        "Body Muscle Indicator",
+        "Basic Metabolism Index",
+        "Blood Mass Indicator"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which vitamin is commonly linked with sunlight exposure?",
+      "category": "GP & Health",
+      "answers": [
+        "Vitamin A",
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin K"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 15
+    },
+    {
+      "type": "single",
+      "question": "If you have 3 mince pies and eat 1, how many are left?",
+      "category": "Fun",
+      "answers": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 4,
+      "time": 10
+    },
+    {
+      "type": "single",
+      "question": "How many letters are in the word 'CHRISTMAS'?",
+      "category": "Fun",
+      "answers": [
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 4,
+      "time": 10
+    },
+    {
+      "type": "single",
+      "question": "What color are stars on the EU flag?",
+      "category": "Fun",
+      "answers": [
+        "Silver",
+        "White",
+        "Gold",
+        "Red"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 15
+    },
+    {
+      "type": "single",
+      "question": "In UK time zones, what do the letters in GMT stand for?",
+      "category": "Fun",
+      "answers": [
+        "General Mean Time",
+        "Greenwich Mean Time",
+        "Global Meridian Time",
+        "Great Meridian Time"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "How many days are in a leap year?",
+      "category": "Fun",
+      "answers": [
+        "364",
+        "365",
+        "366",
+        "367"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 15
+    }
+  ]
+}

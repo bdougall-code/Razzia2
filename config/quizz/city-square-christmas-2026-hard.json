@@ -1,0 +1,331 @@
+{
+  "id": "oZFkEAKMjBO_5Yt5mmutH",
+  "gameMode": "quiz",
+  "subject": "City Square Medical Group Christmas Quiz 2026 (Hard Mode)",
+  "questions": [
+    {
+      "type": "single",
+      "question": "In Charles Dickens' 'A Christmas Carol', what is the first name of Scrooge?",
+      "category": "Christmas",
+      "answers": [
+        "Edmund",
+        "Ebenezer",
+        "Elias",
+        "Ernest"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which ocean current is largely responsible for the UK's relatively mild winters?",
+      "category": "Christmas",
+      "answers": [
+        "Labrador Current",
+        "Canary Current",
+        "Gulf Stream",
+        "Benguela Current"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "In the UK, Twelfth Night traditionally falls on which date?",
+      "category": "Christmas",
+      "answers": [
+        "1 January",
+        "5 January",
+        "6 January",
+        "12 January"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "multi",
+      "question": "Which TWO ingredients are mandatory for a traditional mincemeat filling nowadays?",
+      "category": "Christmas",
+      "answers": [
+        "Dried fruit",
+        "Suet (or vegetarian suet)",
+        "Ground beef",
+        "Anchovies"
+      ],
+      "solutions": [
+        0,
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "What is the liturgical season that immediately precedes Christmas in many Christian traditions?",
+      "category": "Christmas",
+      "answers": [
+        "Lent",
+        "Advent",
+        "Epiphany",
+        "Pentecost"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "What is the SI unit of electrical resistance?",
+      "category": "General Knowledge",
+      "answers": [
+        "Volt",
+        "Watt",
+        "Ohm",
+        "Ampere"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 15
+    },
+    {
+      "type": "single",
+      "question": "Which city is the de facto seat of government for the Netherlands?",
+      "category": "General Knowledge",
+      "answers": [
+        "Amsterdam",
+        "Rotterdam",
+        "Utrecht",
+        "The Hague"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Who composed 'The Four Seasons'?",
+      "category": "General Knowledge",
+      "answers": [
+        "Handel",
+        "Vivaldi",
+        "Bach",
+        "Mozart"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which element has the chemical symbol 'W'?",
+      "category": "General Knowledge",
+      "answers": [
+        "Tungsten",
+        "Tin",
+        "Tantalum",
+        "Titanium"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "In computing, what does 'HTTP' stand for?",
+      "category": "General Knowledge",
+      "answers": [
+        "HyperText Transfer Protocol",
+        "High Transfer Text Process",
+        "Hyperlink Transmission Protocol",
+        "Hosted Text Transfer Process"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which cranial nerve is primarily responsible for smell?",
+      "category": "GP & Health",
+      "answers": [
+        "Optic nerve (II)",
+        "Trigeminal nerve (V)",
+        "Olfactory nerve (I)",
+        "Facial nerve (VII)"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "What does NICE stand for in UK healthcare?",
+      "category": "GP & Health",
+      "answers": [
+        "National Institute for Care Excellence",
+        "National Institute for Clinical Excellence",
+        "National Institute for Clinical Evaluation",
+        "National Institute for Care Evaluation"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "multi",
+      "question": "Which THREE are components of lifestyle management for hypertension?",
+      "category": "GP & Health",
+      "answers": [
+        "Reducing salt intake",
+        "Regular physical activity",
+        "Smoking cessation",
+        "Increasing processed sugar intake"
+      ],
+      "solutions": [
+        0,
+        1,
+        2
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "For adults, which influenza vaccination route is typically used in UK primary care?",
+      "category": "GP & Health",
+      "answers": [
+        "Intramuscular injection",
+        "Intranasal spray",
+        "Oral capsule",
+        "Subcutaneous implant"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which organism most commonly causes uncomplicated urinary tract infection in adult women?",
+      "category": "GP & Health",
+      "answers": [
+        "Staphylococcus aureus",
+        "Escherichia coli",
+        "Pseudomonas aeruginosa",
+        "Klebsiella pneumoniae"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which board game features locations such as Mayfair and Old Kent Road in the UK edition?",
+      "category": "Fun",
+      "answers": [
+        "Risk",
+        "Cluedo",
+        "Monopoly",
+        "Scrabble"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 15
+    },
+    {
+      "type": "single",
+      "question": "How many ghosts visit Scrooge in total in 'A Christmas Carol' (including Marley)?",
+      "category": "Fun",
+      "answers": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "multi",
+      "question": "Which TWO are stars in the Winter Hexagon asterism?",
+      "category": "Fun",
+      "answers": [
+        "Sirius",
+        "Betelgeuse",
+        "Polaris",
+        "Vega"
+      ],
+      "solutions": [
+        0,
+        1
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "In probability, what is the chance of rolling a sum of 7 with two fair six-sided dice?",
+      "category": "Fun",
+      "answers": [
+        "1/12",
+        "1/9",
+        "1/6",
+        "1/3"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "How many UK bank holidays are there in England and Wales in most years?",
+      "category": "Fun",
+      "answers": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    }
+  ]
+}
