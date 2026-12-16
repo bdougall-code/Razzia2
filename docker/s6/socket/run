@@ -4,6 +4,7 @@ PUID=${PUID:-1000}
 PGID=${PGID:-1000}
 SYNC_MODE=${SYNC_MODE:-merge}
 mkdir -p /app/config
+echo "[config-sync] mode=$SYNC_MODE"
 
 # Seed default config content for fresh/persistent volumes without
 # overwriting existing runtime data.
@@ -17,6 +18,7 @@ for dir in quizz branding; do
 
       if [ ! -e "$target" ] || [ "$SYNC_MODE" = "overwrite" ]; then
         cp -R "$source" "$target"
+        echo "[config-sync] upserted $target"
       fi
     done
   fi

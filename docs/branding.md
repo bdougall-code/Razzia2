@@ -45,3 +45,6 @@ If live branding or quiz files are stale:
 2. Deploy once
 3. Remove `SYNC_MODE` (or set back to `merge`) for normal runtime behavior
 
+
+
+You can verify mode in Railway logs: the socket service prints lines such as `[config-sync] mode=overwrite` and `[config-sync] upserted /app/config/branding/theme.json` during startup.
