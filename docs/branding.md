@@ -21,7 +21,7 @@ Create `config/branding/theme.json`:
   },
   "logo": "/branding/logo.svg",
   "favicon": "/branding/favicon.svg",
-  "background": "/branding/background.png"  
+  "background": "/branding/background.png"
 }
 ```
 
@@ -32,3 +32,16 @@ All fields are optional: anything you omit keeps its default value.
 - `answerColors`: up to 4 answer-button colors
 - `font`: a font family + an optional stylesheet URL (e.g. Google Fonts)
 - `logo` / `favicon` / `background`: drop the files in `config/branding/` and reference them here
+## Railway Deploys (persistent config volume)
+
+Railway keeps `/app/config` between deploys. That means existing files in the volume can override newer defaults shipped in the image.
+
+- Default behavior (`SYNC_MODE=merge`): only missing files are copied from `/app/default-config` to `/app/config`
+- One-time reset behavior (`SYNC_MODE=overwrite`): matching files in `/app/config/branding` and `/app/config/quizz` are replaced from `/app/default-config`
+
+If live branding or quiz files are stale:
+
+1. In Railway service variables, set `SYNC_MODE=overwrite`
+2. Deploy once
+3. Remove `SYNC_MODE` (or set back to `merge`) for normal runtime behavior
+

@@ -2,6 +2,7 @@
 export NODE_ENV=production CONFIG_PATH=/app/config SOCKET_PORT=3001
 PUID=${PUID:-1000}
 PGID=${PGID:-1000}
+SYNC_MODE=${SYNC_MODE:-merge}
 mkdir -p /app/config
 
 # Seed default config content for fresh/persistent volumes without
@@ -14,7 +15,7 @@ for dir in quizz branding; do
       [ -e "$source" ] || continue
       target="/app/config/$dir/$(basename "$source")"
 
-      if [ ! -e "$target" ]; then
+      if [ ! -e "$target" ] || [ "$SYNC_MODE" = "overwrite" ]; then
         cp -R "$source" "$target"
       fi
     done
