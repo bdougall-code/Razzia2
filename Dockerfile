@@ -16,6 +16,10 @@ RUN --mount=type=cache,id=s/1dcbcef9-6ef4-4293-a33b-187e94156d5b-/pnpm/store,tar
 
 COPY . .
 
+# Ensure config path exists even when `config/` is absent from the source snapshot
+# (e.g. not committed or filtered by CI context).
+RUN mkdir -p /app/config
+
 RUN pnpm build
 
 # ---- RUNNER ----
