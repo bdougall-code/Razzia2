@@ -3,5 +3,23 @@ export NODE_ENV=production CONFIG_PATH=/app/config SOCKET_PORT=3001
 PUID=${PUID:-1000}
 PGID=${PGID:-1000}
 mkdir -p /app/config
+
+# Seed default config content for fresh/persistent volumes without
+# overwriting existing runtime data.
+for dir in quizz branding; do
+  if [ -d "/app/default-config/$dir" ]; then
+    mkdir -p "/app/config/$dir"
+
+    for source in /app/default-config/$dir/*; do
+      [ -e "$source" ] || continue
+      target="/app/config/$dir/$(basename "$source")"
+
+      if [ ! -e "$target" ]; then
+        cp -R "$source" "$target"
+      fi
+    done
+  fi
+done
+
 find /app/config \( ! -user "$PUID" -o ! -group "$PGID" \) -exec chown -h "$PUID:$PGID" {} +
 exec su-exec "$PUID:$PGID" node /app/socket/index.cjs
