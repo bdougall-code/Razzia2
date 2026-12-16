@@ -18,7 +18,7 @@ const Background = ({ children }: PropsWithChildren) => {
       <img
         src={logo}
         onError={imageFallback(defaultLogo)}
-        className="mb-10 h-16"
+        className="mb-10 h-80"
         alt={appName}
       />
       {children}
@@ -38,3 +38,4 @@ const Background = ({ children }: PropsWithChildren) => {
 }
 
 export default Background
+
