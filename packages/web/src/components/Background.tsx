@@ -24,7 +24,7 @@ const Background = ({ children }: PropsWithChildren) => {
       {children}
 
       <a
-        href="https://github.com/Ralex91/Razzia"
+        href="https://www.medflows.co.uk"
         target="_blank"
         rel="noopener noreferrer"
         className="absolute bottom-4 left-1/2 flex -translate-x-1/2 items-center gap-1.5 text-sm font-semibold text-white/50 transition-colors hover:text-white/80"
