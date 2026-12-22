@@ -1,0 +1,327 @@
+{
+  "id": "wF_kEq0-z44UKKjYW6Y4K",
+  "gameMode": "quiz",
+  "subject": "MedQuiz",
+  "questions": [
+    {
+      "type": "single",
+      "question": "Which electrolyte disturbance is classically associated with tall tented T waves on an ECG?",
+      "category": "Cardiology",
+      "answers": [
+        "Hypokalaemia",
+        "Hyperkalaemia",
+        "Hypercalcaemia",
+        "Hyponatraemia"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "A harsh ejection systolic murmur radiating to the carotids classically suggests which valve lesion?",
+      "category": "Cardiology",
+      "answers": [
+        "Aortic regurgitation",
+        "Mitral stenosis",
+        "Aortic stenosis",
+        "Mitral regurgitation"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Which arrhythmia typically produces an irregularly irregular pulse without discrete P waves?",
+      "category": "Cardiology",
+      "answers": [
+        "Atrial flutter",
+        "Atrial fibrillation",
+        "Sinus tachycardia",
+        "Ventricular bigeminy"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Which heart sound is associated with atrial contraction against a stiff noncompliant ventricle?",
+      "category": "Cardiology",
+      "answers": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Which manoeuvre typically increases the murmur of hypertrophic obstructive cardiomyopathy?",
+      "category": "Cardiology",
+      "answers": [
+        "Isometric handgrip",
+        "Squatting",
+        "Passive leg raise",
+        "Valsalva"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Primary adrenal insufficiency with hyperpigmentation and hypotension is called what?",
+      "category": "Endocrinology",
+      "answers": [
+        "Cushing disease",
+        "Graves disease",
+        "Addison disease",
+        "Conn syndrome"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "In Graves disease, stimulating antibodies usually target which receptor?",
+      "category": "Endocrinology",
+      "answers": [
+        "Insulin receptor",
+        "TSH receptor",
+        "ACTH receptor",
+        "PTH receptor"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Euvolaemic hypotonic hyponatraemia with inappropriately concentrated urine most strongly suggests what?",
+      "category": "Endocrinology",
+      "answers": [
+        "Diabetes insipidus",
+        "Primary polydipsia",
+        "SIADH",
+        "Hyperaldosteronism"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Which antigen is targeted by antibodies commonly seen in primary membranous nephropathy?",
+      "category": "Renal",
+      "answers": [
+        "Anti-GBM antigen",
+        "PLA2R",
+        "MPO",
+        "PR3"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Long-term metformin therapy is associated with deficiency of which vitamin?",
+      "category": "Pharmacology",
+      "answers": [
+        "Vitamin B6",
+        "Vitamin C",
+        "Vitamin B12",
+        "Vitamin D"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "A stroke in the dominant middle cerebral artery territory can cause which language deficit?",
+      "category": "Neurology",
+      "answers": [
+        "Ataxia",
+        "Aphasia",
+        "Diplopia",
+        "Anosmia"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Which neurotransmitter is reduced in the nigrostriatal pathway in Parkinson disease?",
+      "category": "Neurology",
+      "answers": [
+        "Serotonin",
+        "Acetylcholine",
+        "GABA",
+        "Dopamine"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Which condition causes fatigable weakness due to antibodies against postsynaptic acetylcholine receptors?",
+      "category": "Neurology",
+      "answers": [
+        "Lambert-Eaton syndrome",
+        "Myasthenia gravis",
+        "Guillain-Barré syndrome",
+        "Motor neurone disease"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Which vitamin should be given urgently in suspected Wernicke encephalopathy?",
+      "category": "Neurology",
+      "answers": [
+        "Riboflavin (B2)",
+        "Niacin (B3)",
+        "Thiamine (B1)",
+        "Folate (B9)"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Brief electric-shock-like unilateral facial pain triggered by touch is characteristic of what?",
+      "category": "Neurology",
+      "answers": [
+        "Cluster headache",
+        "Trigeminal neuralgia",
+        "Bell palsy",
+        "Temporal arteritis"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Which virus causes most classic cases of infectious mononucleosis?",
+      "category": "Infectious Disease",
+      "answers": [
+        "Cytomegalovirus",
+        "Epstein-Barr virus",
+        "Adenovirus",
+        "Parvovirus B19"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Kawasaki disease is particularly associated with aneurysms affecting which arteries?",
+      "category": "Paediatrics",
+      "answers": [
+        "Carotid arteries",
+        "Renal arteries",
+        "Pulmonary arteries",
+        "Coronary arteries"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Accumulation of which peptide contributes to the dry cough associated with ACE inhibitors?",
+      "category": "Pharmacology",
+      "answers": [
+        "Histamine",
+        "Dopamine",
+        "Bradykinin",
+        "Aldosterone"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "What is the specific antidote used for serious digoxin poisoning?",
+      "category": "Pharmacology",
+      "answers": [
+        "Protamine",
+        "Digoxin immune Fab",
+        "Vitamin K",
+        "Naloxone"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Which anticoagulant inhibits vitamin K epoxide reductase?",
+      "category": "Pharmacology",
+      "answers": [
+        "Heparin",
+        "Apixaban",
+        "Dabigatran",
+        "Warfarin"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 30
+    }
+  ]
+}
