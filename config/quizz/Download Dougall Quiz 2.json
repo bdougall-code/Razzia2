@@ -1,0 +1,327 @@
+{
+  "id": "K9m_7ywebK7MmxRMk3TXW",
+  "gameMode": "quiz",
+  "subject": "Dougall Climbing Based",
+  "questions": [
+    {
+      "type": "single",
+      "question": "Who led the first successful ascent of the Matterhorn in 1865?",
+      "category": "Climbing",
+      "answers": [
+        "Edward Whymper",
+        "George Mallory",
+        "Edmund Hillary",
+        "Chris Bonington"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which mountain was first summited by Edmund Hillary and Tenzing Norgay in 1953?",
+      "category": "Climbing",
+      "answers": [
+        "K2",
+        "Lhotse",
+        "Everest",
+        "Makalu"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which climbing rating system uses grades such as 5.10 and 5.12?",
+      "category": "Climbing",
+      "answers": [
+        "French sport scale",
+        "UIAA scale",
+        "Yosemite Decimal System",
+        "Ewbank system"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which grading system is traditionally used for bouldering problems in the forest near Paris?",
+      "category": "Climbing",
+      "answers": [
+        "Ewbank",
+        "Fontainebleau",
+        "UIAA",
+        "Saxon"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which Swiss climber completed the first solo ascent of the Eiger north face in 1963?",
+      "category": "Climbing",
+      "answers": [
+        "Riccardo Cassin",
+        "Gaston Rébuffat",
+        "Michel Darbellay",
+        "Lionel Terray"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which Norwegian explorer led the first expedition to reach the South Pole in 1911, using skis and dog sleds?",
+      "category": "Skiing",
+      "answers": [
+        "Fridtjof Nansen",
+        "Roald Amundsen",
+        "Robert Falcon Scott",
+        "Ernest Shackleton"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which French resort hosted the first Winter Olympic Games in 1924?",
+      "category": "Skiing",
+      "answers": [
+        "Grenoble",
+        "Albertville",
+        "Chamonix",
+        "Annecy"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which alpine skiing event typically has the tightest gate spacing and shortest turns?",
+      "category": "Skiing",
+      "answers": [
+        "Slalom",
+        "Downhill",
+        "Super-G",
+        "Giant slalom"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which cross-country technique uses a lateral V-pattern push similar to ice skating?",
+      "category": "Skiing",
+      "answers": [
+        "Classic diagonal stride",
+        "Telemark",
+        "Skate skiing",
+        "Mogul skiing"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which winter sport combines cross-country skiing with rifle shooting?",
+      "category": "Skiing",
+      "answers": [
+        "Nordic combined",
+        "Biathlon",
+        "Ski cross",
+        "Ski mountaineering"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which 1648 settlement ended the Thirty Years War?",
+      "category": "History",
+      "answers": [
+        "Peace of Augsburg",
+        "Peace of Utrecht",
+        "Congress of Vienna",
+        "Peace of Westphalia"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "In which year did the Berlin Wall open, leading to its fall?",
+      "category": "Germany",
+      "answers": [
+        "1987",
+        "1989",
+        "1990",
+        "1991"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "In which French palace was the German Empire proclaimed in January 1871?",
+      "category": "Germany",
+      "answers": [
+        "Versailles",
+        "Fontainebleau",
+        "Tuileries",
+        "Compiègne"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which German reformer is associated with the Ninety-five Theses of 1517?",
+      "category": "History",
+      "answers": [
+        "John Calvin",
+        "Huldrych Zwingli",
+        "Martin Luther",
+        "Philipp Melanchthon"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which city gave its name to the German republic established after the First World War?",
+      "category": "Germany",
+      "answers": [
+        "Bonn",
+        "Hamburg",
+        "Weimar",
+        "Munich"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which German chancellor pursued Ostpolitik in the early 1970s?",
+      "category": "Germany",
+      "answers": [
+        "Helmut Kohl",
+        "Willy Brandt",
+        "Konrad Adenauer",
+        "Helmut Schmidt"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which 1815 battle finally ended Napoleon’s Hundred Days?",
+      "category": "History",
+      "answers": [
+        "Leipzig",
+        "Austerlitz",
+        "Waterloo",
+        "Jena"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which Byzantine city was conquered by Ottoman forces in 1453?",
+      "category": "History",
+      "answers": [
+        "Antioch",
+        "Thessaloniki",
+        "Constantinople",
+        "Alexandria"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which German scientist proposed continental drift in 1912?",
+      "category": "Germany",
+      "answers": [
+        "Alexander von Humboldt",
+        "Alfred Wegener",
+        "Carl Friedrich Gauss",
+        "Ernst Haeckel"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which Bonn-born composer wrote the Ninth Symphony featuring the Ode to Joy?",
+      "category": "Germany",
+      "answers": [
+        "Johannes Brahms",
+        "Richard Wagner",
+        "Robert Schumann",
+        "Ludwig van Beethoven"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 25
+    }
+  ]
+}

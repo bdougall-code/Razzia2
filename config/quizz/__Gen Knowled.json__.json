@@ -1,0 +1,327 @@
+{
+  "id": "gvcRiBaF2NA6srYnl-JNs",
+  "gameMode": "quiz",
+  "subject": "Gen Knowled",
+  "questions": [
+    {
+      "type": "single",
+      "question": "What is the capital of New Zealand?",
+      "category": "Geography",
+      "answers": [
+        "Auckland",
+        "Wellington",
+        "Christchurch",
+        "Hamilton"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which is the longest river flowing entirely within France?",
+      "category": "Geography",
+      "answers": [
+        "Seine",
+        "Rhône",
+        "Loire",
+        "Garonne"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "In which modern country is the ancient city of Petra?",
+      "category": "Geography",
+      "answers": [
+        "Egypt",
+        "Lebanon",
+        "Jordan",
+        "Syria"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "In which year was the Battle of Hastings?",
+      "category": "History",
+      "answers": [
+        "1066",
+        "1215",
+        "1086",
+        "1016"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which empire was ruled by Mansa Musa in the fourteenth century?",
+      "category": "History",
+      "answers": [
+        "Songhai Empire",
+        "Mali Empire",
+        "Aksumite Empire",
+        "Ghana Empire"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which element has atomic number 26?",
+      "category": "Science",
+      "answers": [
+        "Copper",
+        "Iron",
+        "Nickel",
+        "Zinc"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which is the largest moon of Saturn?",
+      "category": "Science",
+      "answers": [
+        "Europa",
+        "Ganymede",
+        "Titan",
+        "Triton"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "What is the SI unit of frequency?",
+      "category": "Science",
+      "answers": [
+        "Joule",
+        "Watt",
+        "Hertz",
+        "Newton"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "What is the process called when plants release water vapour through their leaves?",
+      "category": "Science",
+      "answers": [
+        "Respiration",
+        "Condensation",
+        "Transpiration",
+        "Germination"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Who formulated the three laws of planetary motion?",
+      "category": "Science",
+      "answers": [
+        "Galileo Galilei",
+        "Isaac Newton",
+        "Nicolaus Copernicus",
+        "Johannes Kepler"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Who wrote One Hundred Years of Solitude?",
+      "category": "Literature",
+      "answers": [
+        "Federico García Lorca",
+        "Jorge Luis Borges",
+        "Gabriel García Márquez",
+        "Pablo Neruda"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Who composed the opera The Magic Flute?",
+      "category": "Music",
+      "answers": [
+        "Ludwig van Beethoven",
+        "Wolfgang Amadeus Mozart",
+        "Joseph Haydn",
+        "Franz Schubert"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Who painted The Persistence of Memory, famous for its melting clocks?",
+      "category": "Art",
+      "answers": [
+        "Pablo Picasso",
+        "Salvador Dalí",
+        "Joan Miró",
+        "Francisco Goya"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Who wrote the play A Doll’s House?",
+      "category": "Literature",
+      "answers": [
+        "August Strindberg",
+        "Anton Chekhov",
+        "Henrik Ibsen",
+        "George Bernard Shaw"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Who wrote Frankenstein, published in 1818?",
+      "category": "Literature",
+      "answers": [
+        "Charlotte Brontë",
+        "Jane Austen",
+        "George Eliot",
+        "Mary Shelley"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "On which type of court is the French Open tennis tournament played?",
+      "category": "Sport",
+      "answers": [
+        "Grass",
+        "Clay",
+        "Hard",
+        "Carpet"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which traditional Japanese theatre form features elaborate makeup and stylised acting?",
+      "category": "Culture",
+      "answers": [
+        "Noh",
+        "Bunraku",
+        "Kabuki",
+        "Kyogen"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "How many players does a rugby union team field at one time?",
+      "category": "Sport",
+      "answers": [
+        "13",
+        "11",
+        "15",
+        "7"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which country is most associated with the development of tango in Buenos Aires?",
+      "category": "Culture",
+      "answers": [
+        "Brazil",
+        "Spain",
+        "Argentina",
+        "Chile"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which board game uses letter tiles to build connecting words on a grid?",
+      "category": "General Knowledge",
+      "answers": [
+        "Boggle",
+        "Scrabble",
+        "Monopoly",
+        "Risk"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    }
+  ]
+}

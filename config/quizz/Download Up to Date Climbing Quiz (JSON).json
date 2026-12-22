@@ -1,0 +1,327 @@
+{
+  "id": "Uli3VMpyiVVqd1waALg-t",
+  "gameMode": "quiz",
+  "subject": "up to date climbing",
+  "questions": [
+    {
+      "type": "single",
+      "question": "Who won men’s boulder-and-lead gold for Great Britain at the Paris 2024 Olympics?",
+      "category": "Competition Climbing",
+      "answers": [
+        "Toby Roberts",
+        "Will Bosi",
+        "Sorato Anraku",
+        "Jakob Schubert"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Who won women’s boulder-and-lead gold at the Paris 2024 Olympics?",
+      "category": "Competition Climbing",
+      "answers": [
+        "Brooke Raboutou",
+        "Janja Garnbret",
+        "Jessica Pilz",
+        "Aleksandra Mirosław"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which Polish athlete won women’s speed climbing gold at Paris 2024?",
+      "category": "Competition Climbing",
+      "answers": [
+        "Aleksandra Kałucka",
+        "Janja Garnbret",
+        "Aleksandra Mirosław",
+        "Deng Lijuan"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which Indonesian athlete won men’s speed climbing gold at Paris 2024?",
+      "category": "Competition Climbing",
+      "answers": [
+        "Sam Watson",
+        "Veddriq Leonardo",
+        "Wu Peng",
+        "Sorato Anraku"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which climber took silver in the Paris 2024 men’s boulder-and-lead final?",
+      "category": "Competition Climbing",
+      "answers": [
+        "Toby Roberts",
+        "Jakob Schubert",
+        "Tomoa Narasaki",
+        "Sorato Anraku"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which 9c sport climb in Flatanger did Jakob Schubert first ascend in 2023?",
+      "category": "Sport Climbing",
+      "answers": [
+        "Silence",
+        "B.I.G.",
+        "DNA",
+        "Change"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Who made the 2022 first ascent of DNA in the Verdon Gorge, proposing 9c?",
+      "category": "Sport Climbing",
+      "answers": [
+        "Seb Bouin",
+        "Adam Ondra",
+        "Alex Megos",
+        "Stefano Ghisolfi"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Who became the first woman to climb 9b+ by sending Excalibur in April 2025?",
+      "category": "Sport Climbing",
+      "answers": [
+        "Janja Garnbret",
+        "Laura Rogora",
+        "Brooke Raboutou",
+        "Jessica Pilz"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Who established Excalibur at 9b+ in 2023?",
+      "category": "Sport Climbing",
+      "answers": [
+        "Will Bosi",
+        "Stefano Ghisolfi",
+        "Jakob Schubert",
+        "Seb Bouin"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Who made the first ascent of the proposed 9c route Duality of Man in Arizona in 2025?",
+      "category": "Sport Climbing",
+      "answers": [
+        "Sean Bailey",
+        "Daniel Woods",
+        "Shawn Raboutou",
+        "Nathaniel Coleman"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Who made the second ascent of DNA (9c) in October 2026?",
+      "category": "Sport Climbing",
+      "answers": [
+        "Adam Ondra",
+        "Seb Bouin",
+        "Jakob Schubert",
+        "Alex Megos"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Who climbed Bibliographie at 9b+ in June 2026, becoming the second woman to achieve the grade?",
+      "category": "Sport Climbing",
+      "answers": [
+        "Janja Garnbret",
+        "Brooke Raboutou",
+        "Laura Rogora",
+        "Babsi Zangerl"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Who made the 2024 first ascent of Spots of Time (V17) in England’s Lake District?",
+      "category": "Bouldering",
+      "answers": [
+        "Will Bosi",
+        "Aidan Roberts",
+        "Hamish McArthur",
+        "Nathaniel Coleman"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Who first climbed Realm of Tor’ment, proposing V17 in 2025?",
+      "category": "Bouldering",
+      "answers": [
+        "Adam Ondra",
+        "Aidan Roberts",
+        "Will Bosi",
+        "Sean Bailey"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Who made the first ascent of Mount Doom in Austria, proposing V17 in March 2025?",
+      "category": "Bouldering",
+      "answers": [
+        "Nicolai Užnik",
+        "Jakob Schubert",
+        "Simon Lorenzi",
+        "Alex Megos"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Who made the 2025 first ascent of Exodia and initially proposed V18?",
+      "category": "Bouldering",
+      "answers": [
+        "Elias Iagnemma",
+        "Stefano Ghisolfi",
+        "Will Bosi",
+        "Sean Bailey"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Who repeated Exodia in October 2026 and suggested V17 rather than the originally proposed V18?",
+      "category": "Bouldering",
+      "answers": [
+        "Alex Megos",
+        "Adam Ondra",
+        "Jakob Schubert",
+        "Simon Lorenzi"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which previously unclimbed 7,453-metre mountain in Pakistan was first summited by a Czech team in July 2024?",
+      "category": "Alpine Climbing",
+      "answers": [
+        "Gasherbrum III",
+        "Yashkuk Sar",
+        "Muchu Chhish",
+        "Thui II"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Who joined Aleš Česen on the 2024 first ascent of Gasherbrum III’s west ridge?",
+      "category": "Alpine Climbing",
+      "answers": [
+        "Tom Livingstone",
+        "Steve House",
+        "Mick Fowler",
+        "Victor Saunders"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which prize organisation published a list of significant 2024 first ascents for its 2025 awards?",
+      "category": "Alpine Climbing",
+      "answers": [
+        "Golden Pitons",
+        "Piolets d’Or",
+        "IFSC World Cup",
+        "UIAA Ice Climbing World Tour"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    }
+  ]
+}
