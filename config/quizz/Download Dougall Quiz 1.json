@@ -1,0 +1,327 @@
+{
+  "id": "4mFL5vIoCe_hrguMt7Emm",
+  "gameMode": "quiz",
+  "subject": "Dougall Quiz 1",
+  "questions": [
+    {
+      "type": "single",
+      "question": "Which king is traditionally credited with building the fifth-century Sigiriya rock citadel?",
+      "category": "Sri Lanka",
+      "answers": [
+        "Parakramabahu I",
+        "Kashyapa I",
+        "Vijayabahu I",
+        "Dutugemunu"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which ancient Sri Lankan capital was captured by Chola forces in 993 CE?",
+      "category": "Sri Lanka",
+      "answers": [
+        "Kandy",
+        "Anuradhapura",
+        "Kotte",
+        "Sitawaka"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "What is the name of the 1815 agreement that brought the Kandyan Kingdom under British control?",
+      "category": "Sri Lanka",
+      "answers": [
+        "Kandyan Proclamation",
+        "Kandyan Treaty",
+        "Kandyan Convention",
+        "Kandyan Accord"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Near which medieval Sri Lankan capital is the Parakrama Samudra reservoir located?",
+      "category": "Sri Lanka",
+      "answers": [
+        "Galle",
+        "Kandy",
+        "Jaffna",
+        "Polonnaruwa"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which European power first established colonial control over coastal parts of Sri Lanka in the sixteenth century?",
+      "category": "Sri Lanka",
+      "answers": [
+        "Netherlands",
+        "Portugal",
+        "Britain",
+        "France"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which Sri Lankan city has a historic fort extensively developed by the Dutch after 1640?",
+      "category": "Sri Lanka",
+      "answers": [
+        "Negombo",
+        "Trincomalee",
+        "Galle",
+        "Matara"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which Scottish king was killed at the Battle of Flodden in 1513?",
+      "category": "Scotland",
+      "answers": [
+        "James II",
+        "James V",
+        "James IV",
+        "James III"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "The Scottish declaration of 1320 addressed to Pope John XXII is named after which town?",
+      "category": "Scotland",
+      "answers": [
+        "Melrose",
+        "Arbroath",
+        "Stirling",
+        "Scone"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "At which battle in 1314 did Robert the Bruce defeat the forces of Edward II?",
+      "category": "Scotland",
+      "answers": [
+        "Dunbar",
+        "Flodden",
+        "Bannockburn",
+        "Pinkie Cleugh"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "The Acts of Union of 1707 created the Kingdom of Great what?",
+      "category": "UK History",
+      "answers": [
+        "Albion",
+        "Ireland",
+        "Wales",
+        "Britain"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which Scottish philosopher wrote The Wealth of Nations, published in 1776?",
+      "category": "Scotland",
+      "answers": [
+        "David Hume",
+        "Thomas Reid",
+        "Adam Smith",
+        "Adam Ferguson"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which Scottish-born scientist discovered the antibacterial effects of penicillin in 1928?",
+      "category": "Scotland",
+      "answers": [
+        "Joseph Lister",
+        "Alexander Fleming",
+        "James Young Simpson",
+        "Edward Jenner"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which English statute of 1689 established key constitutional limits on the monarchy?",
+      "category": "UK History",
+      "answers": [
+        "Act of Settlement",
+        "Bill of Rights",
+        "Act of Union",
+        "Reform Act"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Who became King of England in 1603 while already reigning as James VI of Scotland?",
+      "category": "UK History",
+      "answers": [
+        "James II",
+        "Charles I",
+        "James I",
+        "Henry VIII"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "At which battle in 1066 was Harold II defeated by William of Normandy?",
+      "category": "UK History",
+      "answers": [
+        "Bosworth",
+        "Towton",
+        "Stamford Bridge",
+        "Hastings"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "What is the name of the charter sealed by King John at Runnymede in 1215?",
+      "category": "UK History",
+      "answers": [
+        "Petition of Right",
+        "Magna Carta",
+        "Bill of Rights",
+        "Habeas Corpus Act"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which English king died at the Battle of Bosworth Field in 1485?",
+      "category": "UK History",
+      "answers": [
+        "Edward IV",
+        "Richard II",
+        "Richard III",
+        "Henry VI"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which prime minister was in office when the Great Reform Act was passed in 1832?",
+      "category": "UK History",
+      "answers": [
+        "Earl Grey",
+        "Earl of Derby",
+        "Lord Liverpool",
+        "Lord John Russell"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Who formulated the three laws of planetary motion using observations collected by Tycho Brahe?",
+      "category": "General Knowledge",
+      "answers": [
+        "Isaac Newton",
+        "Nicolaus Copernicus",
+        "Johannes Kepler",
+        "Galileo Galilei"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "What is the SI unit of magnetic flux?",
+      "category": "General Knowledge",
+      "answers": [
+        "Tesla",
+        "Henry",
+        "Farad",
+        "Weber"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 20
+    }
+  ]
+}
