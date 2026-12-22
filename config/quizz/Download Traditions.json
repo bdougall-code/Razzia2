@@ -1,0 +1,327 @@
+{
+  "id": "sc_6kHbh78q-fJ2mTvmB0",
+  "gameMode": "quiz",
+  "subject": "Traditions",
+  "questions": [
+    {
+      "type": "single",
+      "question": "Which Spanish town hosts the annual La Tomatina tomato-throwing festival?",
+      "category": "Festivals",
+      "answers": [
+        "Pamplona",
+        "Buñol",
+        "Seville",
+        "Toledo"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "During Japanese Setsubun celebrations, which food is traditionally thrown to drive away bad luck?",
+      "category": "Traditions",
+      "answers": [
+        "Rice",
+        "Peanuts",
+        "Roasted soybeans",
+        "Sesame seeds"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "What is the Thai New Year festival associated with water splashing called?",
+      "category": "Festivals",
+      "answers": [
+        "Songkran",
+        "Loy Krathong",
+        "Yi Peng",
+        "Vesak"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which Indian spring festival is famous for coloured powders?",
+      "category": "Festivals",
+      "answers": [
+        "Diwali",
+        "Navratri",
+        "Holi",
+        "Onam"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "In which country does Kukur Tihar honour dogs with garlands and treats?",
+      "category": "Festivals",
+      "answers": [
+        "Bhutan",
+        "Nepal",
+        "Thailand",
+        "Sri Lanka"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "What is the Japanese spring tradition of viewing cherry blossoms called?",
+      "category": "Traditions",
+      "answers": [
+        "Tanabata",
+        "Tsukimi",
+        "Hanami",
+        "Omiyage"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "What is the Scottish Hogmanay custom of the first visitor entering a home after midnight called?",
+      "category": "Traditions",
+      "answers": [
+        "First-footing",
+        "First-lighting",
+        "First-calling",
+        "First-stepping"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which saint is honoured by candlelit processions in Sweden on 13 December?",
+      "category": "Traditions",
+      "answers": [
+        "Saint Bridget",
+        "Saint Lucia",
+        "Saint Agnes",
+        "Saint Cecilia"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "In Iceland, the Christmas tradition Jólabókaflóð centres on giving which gifts?",
+      "category": "Traditions",
+      "answers": [
+        "Candles",
+        "Scarves",
+        "Books",
+        "Chocolates"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which flower is commonly used on Mexican Día de Muertos altars?",
+      "category": "Festivals",
+      "answers": [
+        "Rose",
+        "Orchid",
+        "Tulip",
+        "Marigold"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "What is the German decorated cone filled with treats for children starting school called?",
+      "category": "Traditions",
+      "answers": [
+        "Adventskranz",
+        "Schultüte",
+        "Lebkuchen",
+        "Maibaum"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "What is the South Korean first-birthday custom where a child selects symbolic objects called?",
+      "category": "Traditions",
+      "answers": [
+        "Chuseok",
+        "Doljabi",
+        "Seollal",
+        "Kimjang"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which Italian folklore figure brings gifts near Epiphany?",
+      "category": "Traditions",
+      "answers": [
+        "La Luna",
+        "La Nonna",
+        "La Befana",
+        "La Stella"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "What is the Greek New Year cake containing a hidden lucky coin called?",
+      "category": "Food & Celebrations",
+      "answers": [
+        "Baklava",
+        "Tsoureki",
+        "Koulouri",
+        "Vasilopita"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "In which country is wearing white on New Year’s Eve widely associated with peace?",
+      "category": "Traditions",
+      "answers": [
+        "Brazil",
+        "Norway",
+        "Canada",
+        "Poland"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "On which Indonesian island is Nyepi observed as a Hindu day of silence?",
+      "category": "Festivals",
+      "answers": [
+        "Java",
+        "Sumatra",
+        "Bali",
+        "Lombok"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which Dutch winter gift-giver is associated with children putting out their shoes?",
+      "category": "Traditions",
+      "answers": [
+        "Krampus",
+        "Sinterklaas",
+        "Ded Moroz",
+        "La Befana"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "What is the name of the festival in Cusco, Peru, celebrating the Inca sun god?",
+      "category": "Festivals",
+      "answers": [
+        "Inti Raymi",
+        "Pachamama Raymi",
+        "Killa Raymi",
+        "Tayta Raymi"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "What is the Ethiopian Orthodox festival commemorating the baptism of Jesus called?",
+      "category": "Festivals",
+      "answers": [
+        "Meskel",
+        "Timkat",
+        "Enkutatash",
+        "Genna"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which Finnish town hosts the Wife Carrying World Championships?",
+      "category": "Traditions",
+      "answers": [
+        "Rovaniemi",
+        "Tampere",
+        "Sonkajärvi",
+        "Kuopio"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    }
+  ]
+}
