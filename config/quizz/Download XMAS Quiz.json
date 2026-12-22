@@ -1,0 +1,327 @@
+{
+  "id": "w8bITyuPH0pB3kHRU3RQz",
+  "gameMode": "quiz",
+  "subject": "XMAS Quiz",
+  "questions": [
+    {
+      "type": "single",
+      "question": "What type of alcoholic drink is German Glühwein?",
+      "category": "German Christmas",
+      "answers": [
+        "Spiced beer",
+        "Mulled wine",
+        "Hot cider",
+        "Coffee liqueur"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "On which date is Saint Nicholas Day (Nikolaustag) celebrated in Germany?",
+      "category": "German Christmas",
+      "answers": [
+        "6 December",
+        "24 December",
+        "25 December",
+        "31 December"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "What is the German fruit bread dusted with icing sugar and strongly associated with Dresden?",
+      "category": "German Christmas",
+      "answers": [
+        "Lebkuchen",
+        "Brezel",
+        "Stollen",
+        "Pumpernickel"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which traditional gift-bringing figure is particularly associated with Christmas in southern Germany?",
+      "category": "German Christmas",
+      "answers": [
+        "Krampus",
+        "Christkind",
+        "Osterhase",
+        "Knecht Ruprecht"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "What is Christmas Eve commonly called in German?",
+      "category": "German Christmas",
+      "answers": [
+        "Nikolaustag",
+        "Silvester",
+        "Karfreitag",
+        "Heiligabend"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which Sri Lankan Dutch Burgher Christmas bread-cake is traditionally eaten with butter or Edam cheese?",
+      "category": "Sri Lankan Christmas",
+      "answers": [
+        "Bibikkan",
+        "Kokis",
+        "Breudher",
+        "Watalappam"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which nut is a characteristic ingredient of Sri Lankan rich Christmas cake?",
+      "category": "Sri Lankan Christmas",
+      "answers": [
+        "Hazelnut",
+        "Cashew",
+        "Macadamia",
+        "Pecan"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which coastal Sri Lankan town is nicknamed Little Rome because of its strong Catholic heritage?",
+      "category": "Sri Lankan Christmas",
+      "answers": [
+        "Galle",
+        "Kandy",
+        "Jaffna",
+        "Negombo"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which grain ingredient is traditionally used in Sri Lankan love cake?",
+      "category": "Sri Lankan Christmas",
+      "answers": [
+        "Semolina",
+        "Cornmeal",
+        "Oats",
+        "Buckwheat"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which Catholic religious service is prominent in Sri Lankan Christmas Eve celebrations?",
+      "category": "Sri Lankan Christmas",
+      "answers": [
+        "Confirmation",
+        "Midnight Mass",
+        "Ash Wednesday Mass",
+        "Good Friday service"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which Australian city began the famous Carols by Candlelight event in 1938?",
+      "category": "Australian Christmas",
+      "answers": [
+        "Sydney",
+        "Brisbane",
+        "Melbourne",
+        "Adelaide"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "At which venue is the traditional Australian Boxing Day cricket Test played?",
+      "category": "Australian Christmas",
+      "answers": [
+        "Sydney Cricket Ground",
+        "Melbourne Cricket Ground",
+        "Adelaide Oval",
+        "The Gabba"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "In which Tasmanian city does the Sydney Hobart Yacht Race finish?",
+      "category": "Australian Christmas",
+      "answers": [
+        "Perth",
+        "Darwin",
+        "Adelaide",
+        "Hobart"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which meringue-based dessert topped with cream and fruit is popular at Australian Christmas celebrations?",
+      "category": "Australian Christmas",
+      "answers": [
+        "Lamington",
+        "Trifle",
+        "Pavlova",
+        "ANZAC biscuit"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which season is it in Australia during Christmas?",
+      "category": "Australian Christmas",
+      "answers": [
+        "Winter",
+        "Spring",
+        "Autumn",
+        "Summer"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which Victorian confectioner is credited with inventing the Christmas cracker?",
+      "category": "UK Christmas",
+      "answers": [
+        "Tom Smith",
+        "Tom Jones",
+        "John Brown",
+        "Henry Cole"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which British monarch delivered the first royal Christmas radio broadcast in 1932?",
+      "category": "UK Christmas",
+      "answers": [
+        "George IV",
+        "George V",
+        "George VI",
+        "Edward VIII"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "What is the UK holiday on 26 December called?",
+      "category": "UK Christmas",
+      "answers": [
+        "Stir-up Day",
+        "Pudding Day",
+        "Boxing Day",
+        "Candlemas"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which coin was traditionally hidden in a British Christmas pudding for good luck?",
+      "category": "UK Christmas",
+      "answers": [
+        "Farthing",
+        "Half-crown",
+        "Shilling",
+        "Sixpence"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which theatrical Christmas tradition features audience chants such as “He’s behind you!”?",
+      "category": "UK Christmas",
+      "answers": [
+        "Pageant",
+        "Pantomime",
+        "Ballet",
+        "Oratorio"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    }
+  ]
+}

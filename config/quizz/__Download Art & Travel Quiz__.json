@@ -1,0 +1,327 @@
+{
+  "id": "gC3iCCIrWuuLbeuCCdS1_",
+  "gameMode": "quiz",
+  "subject": "Art & Travel Quiz",
+  "questions": [
+    {
+      "type": "single",
+      "question": "Who painted The Birth of Venus?",
+      "category": "Art",
+      "answers": [
+        "Caravaggio",
+        "Sandro Botticelli",
+        "Raphael",
+        "Titian"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which Madrid museum houses Velázquez’s Las Meninas?",
+      "category": "Art",
+      "answers": [
+        "Reina Sofía",
+        "Thyssen-Bornemisza",
+        "Museo del Prado",
+        "Louvre"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Who created the Japanese woodblock print The Great Wave off Kanagawa?",
+      "category": "Art",
+      "answers": [
+        "Utagawa Hiroshige",
+        "Kitagawa Utamaro",
+        "Katsushika Hokusai",
+        "Tōshūsai Sharaku"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which artistic movement takes its name from Monet’s Impression, Sunrise?",
+      "category": "Art",
+      "answers": [
+        "Cubism",
+        "Impressionism",
+        "Fauvism",
+        "Surrealism"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Who designed Barcelona’s Sagrada Família?",
+      "category": "Art",
+      "answers": [
+        "Santiago Calatrava",
+        "Antoni Gaudí",
+        "Ludwig Mies van der Rohe",
+        "Le Corbusier"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Who painted The Night Watch in 1642?",
+      "category": "Art",
+      "answers": [
+        "Vincent van Gogh",
+        "Jan van Eyck",
+        "Rembrandt van Rijn",
+        "Anthony van Dyck"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which Mexican artist painted The Two Fridas in 1939?",
+      "category": "Art",
+      "answers": [
+        "Leonora Carrington",
+        "Remedios Varo",
+        "María Izquierdo",
+        "Frida Kahlo"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Who sculpted The Thinker?",
+      "category": "Art",
+      "answers": [
+        "Constantin Brâncuși",
+        "Auguste Rodin",
+        "Alberto Giacometti",
+        "Aristide Maillol"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which Dutch abstract art movement was associated with Piet Mondrian and Theo van Doesburg?",
+      "category": "Art",
+      "answers": [
+        "Die Brücke",
+        "De Stijl",
+        "Bauhaus",
+        "Der Blaue Reiter"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which Florence museum houses Michelangelo’s original marble David?",
+      "category": "Art",
+      "answers": [
+        "Uffizi Gallery",
+        "Galleria dell’Accademia",
+        "Borghese Gallery",
+        "Pinacoteca Ambrosiana"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which Jordanian ancient city is famous for its rock-cut Treasury?",
+      "category": "Travel",
+      "answers": [
+        "Palmyra",
+        "Baalbek",
+        "Petra",
+        "Jerash"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which Cambodian temple complex appears on the national flag?",
+      "category": "Travel",
+      "answers": [
+        "Angkor Thom",
+        "Bayon",
+        "Preah Vihear",
+        "Angkor Wat"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which ancient Inca citadel sits high above the Urubamba Valley in Peru?",
+      "category": "Travel",
+      "answers": [
+        "Machu Picchu",
+        "Sacsayhuamán",
+        "Chan Chan",
+        "Ollantaytambo"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which Moroccan town is famous for blue-painted streets and buildings?",
+      "category": "Travel",
+      "answers": [
+        "Essaouira",
+        "Meknes",
+        "Chefchaouen",
+        "Ouarzazate"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which major island is shared by Indonesia, Malaysia and Brunei?",
+      "category": "Travel",
+      "answers": [
+        "Sumatra",
+        "Java",
+        "Borneo",
+        "Sulawesi"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which city is home to Charles Bridge and a famous hilltop castle?",
+      "category": "Travel",
+      "answers": [
+        "Budapest",
+        "Vienna",
+        "Prague",
+        "Kraków"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which Northern Irish coastal feature is made of interlocking hexagonal basalt columns?",
+      "category": "Travel",
+      "answers": [
+        "Giant’s Causeway",
+        "Cliffs of Moher",
+        "Old Man of Hoy",
+        "Durdle Door"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "In which country are the Silk Road cities Samarkand and Bukhara?",
+      "category": "Travel",
+      "answers": [
+        "Tajikistan",
+        "Kyrgyzstan",
+        "Uzbekistan",
+        "Turkmenistan"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "In which country is the vast Salar de Uyuni salt flat?",
+      "category": "Travel",
+      "answers": [
+        "Chile",
+        "Peru",
+        "Argentina",
+        "Bolivia"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 20
+    },
+    {
+      "type": "single",
+      "question": "Which volcano overlooking Naples famously erupted in AD 79?",
+      "category": "Travel",
+      "answers": [
+        "Etna",
+        "Stromboli",
+        "Vesuvius",
+        "Vulcano"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 20
+    }
+  ]
+}
