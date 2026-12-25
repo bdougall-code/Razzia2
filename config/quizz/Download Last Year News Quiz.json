@@ -1,0 +1,327 @@
+{
+  "id": "X8i4PWqDh_BJil-89_7OX",
+  "gameMode": "quiz",
+  "subject": "last year news",
+  "questions": [
+    {
+      "type": "single",
+      "question": "Which country adopted the euro on 1 January 2026?",
+      "category": "World News",
+      "answers": [
+        "Romania",
+        "Bulgaria",
+        "Poland",
+        "Hungary"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "In which country was President Nicolás Maduro captured by US forces in January 2026?",
+      "category": "World News",
+      "answers": [
+        "Colombia",
+        "Ecuador",
+        "Venezuela",
+        "Bolivia"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Of which US city did Zohran Mamdani become mayor in January 2026?",
+      "category": "World News",
+      "answers": [
+        "Chicago",
+        "New York City",
+        "Boston",
+        "Los Angeles"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which country was struck by US and Israeli forces in February 2026?",
+      "category": "World News",
+      "answers": [
+        "Iran",
+        "Syria",
+        "Yemen",
+        "Lebanon"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which Himalayan country suffered devastating floods and landslides in August 2026?",
+      "category": "World News",
+      "answers": [
+        "Bhutan",
+        "Nepal",
+        "Pakistan",
+        "Laos"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which country hosted the Milano Cortina 2026 Winter Olympics?",
+      "category": "Sport",
+      "answers": [
+        "Austria",
+        "France",
+        "Italy",
+        "Switzerland"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which nation won the 2026 men’s FIFA World Cup?",
+      "category": "Sport",
+      "answers": [
+        "Argentina",
+        "Spain",
+        "France",
+        "England"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which team lost the 2026 FIFA World Cup final to Spain?",
+      "category": "Sport",
+      "answers": [
+        "Brazil",
+        "France",
+        "Argentina",
+        "Portugal"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which Scottish city hosted the 2026 Commonwealth Games?",
+      "category": "Sport",
+      "answers": [
+        "Edinburgh",
+        "Glasgow",
+        "Aberdeen",
+        "Dundee"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which club won the English Premier League title in 2026, ending a 22-year wait?",
+      "category": "Sport",
+      "answers": [
+        "Liverpool",
+        "Chelsea",
+        "Arsenal",
+        "Manchester City"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which American figure skater was among the standout athletes at the 2026 Winter Olympics?",
+      "category": "Sport",
+      "answers": [
+        "Alysa Liu",
+        "Karen Chen",
+        "Mirai Nagasu",
+        "Gracie Gold"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which agency launched the crewed Artemis II lunar mission in April 2026?",
+      "category": "Science & Technology",
+      "answers": [
+        "ESA",
+        "NASA",
+        "JAXA",
+        "ISRO"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which spacecraft carried the Artemis II crew around the Moon in 2026?",
+      "category": "Science & Technology",
+      "answers": [
+        "Dragon",
+        "Starliner",
+        "Orion",
+        "Soyuz"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "How many astronauts flew aboard Artemis II in 2026?",
+      "category": "Science & Technology",
+      "answers": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which celestial body did the Artemis II crew fly around in 2026?",
+      "category": "Science & Technology",
+      "answers": [
+        "Mars",
+        "Venus",
+        "Moon",
+        "Sun"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which anniversary of the US Declaration of Independence was celebrated in 2026?",
+      "category": "Culture",
+      "answers": [
+        "200th",
+        "225th",
+        "250th",
+        "275th"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which rapper became the most Grammy-awarded hip-hop artist in February 2026?",
+      "category": "Culture",
+      "answers": [
+        "Drake",
+        "Kendrick Lamar",
+        "J. Cole",
+        "Kanye West"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Whose album Debí tirar más fotos won Album of the Year at the 2026 Grammys?",
+      "category": "Culture",
+      "answers": [
+        "Bad Bunny",
+        "Rosalía",
+        "J Balvin",
+        "Karol G"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which country hosted the 2026 Asian Games?",
+      "category": "Sport",
+      "answers": [
+        "China",
+        "South Korea",
+        "Japan",
+        "Thailand"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 25
+    },
+    {
+      "type": "single",
+      "question": "Which technology dominated 2026 headlines about generative models and workplace automation?",
+      "category": "Technology",
+      "answers": [
+        "Quantum teleportation",
+        "Artificial intelligence",
+        "Nuclear fusion",
+        "Blockchain"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 25
+    }
+  ]
+}
