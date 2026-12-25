@@ -1,0 +1,327 @@
+{
+  "id": "pf1eLyHnF6HvUJFDDcxpF",
+  "gameMode": "quiz",
+  "subject": "Last Year News 2 - Hard",
+  "questions": [
+    {
+      "type": "single",
+      "question": "Who won the 2026 Nobel Prize in Literature?",
+      "category": "Literature",
+      "answers": [
+        "Margaret Atwood",
+        "Anne Carson",
+        "Alice Munro",
+        "Michael Ondaatje"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Which novel won the 2026 Booker Prize?",
+      "category": "Literature",
+      "answers": [
+        "The Disappearers",
+        "Black Bag",
+        "The End of Everything",
+        "May We Feed the King"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Who wrote the 2026 International Booker winner Taiwan Travelogue?",
+      "category": "Literature",
+      "answers": [
+        "Yáng Shuāng-zǐ",
+        "Shida Bazyar",
+        "Rene Karabash",
+        "Marie NDiaye"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Who translated Taiwan Travelogue into English?",
+      "category": "Literature",
+      "answers": [
+        "Ruth Martin",
+        "Lin King",
+        "Sophie Hughes",
+        "Ross Benjamin"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Who wrote Angel Down, the 2026 Pulitzer Prize winner for Fiction?",
+      "category": "Literature",
+      "answers": [
+        "Katie Kitamura",
+        "Torrey Peters",
+        "Daniel Kraus",
+        "Percival Everett"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Which historian won the 2026 Pulitzer Prize for History for We the People?",
+      "category": "Literature",
+      "answers": [
+        "Jill Lepore",
+        "Mary Beard",
+        "Anne Applebaum",
+        "Doris Kearns Goodwin"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "In which decade is the 2026 International Booker winner Taiwan Travelogue principally set?",
+      "category": "Literature",
+      "answers": [
+        "1910s",
+        "1930s",
+        "1950s",
+        "1970s"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "On which English county’s coast is The End of Everything principally set?",
+      "category": "Literature",
+      "answers": [
+        "Cornwall",
+        "Norfolk",
+        "Kent",
+        "Sussex"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Who wrote There Is No Place for Us, winner of the 2026 Pulitzer for General Nonfiction?",
+      "category": "Literature",
+      "answers": [
+        "Brian Goldstone",
+        "Jill Lepore",
+        "Daniel Kraus",
+        "Scott Anderson"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Who chaired the 2026 Booker Prize judging panel?",
+      "category": "Literature",
+      "answers": [
+        "Margaret Atwood",
+        "Mary Beard",
+        "Bernardine Evaristo",
+        "Hilary Mantel"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Which South American president was captured by US forces in January 2026?",
+      "category": "World Events",
+      "answers": [
+        "Gustavo Petro",
+        "Nicolás Maduro",
+        "Luiz Inácio Lula da Silva",
+        "Luis Arce"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Which country became the 21st eurozone member in January 2026?",
+      "category": "World Events",
+      "answers": [
+        "Romania",
+        "Poland",
+        "Bulgaria",
+        "Hungary"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Which strategically important waterway became central to oil-shipping disruptions during the 2026 Iran conflict?",
+      "category": "World Events",
+      "answers": [
+        "Strait of Malacca",
+        "Strait of Hormuz",
+        "Strait of Gibraltar",
+        "Bering Strait"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Which city hosted the 18th BRICS summit in September 2026?",
+      "category": "World Events",
+      "answers": [
+        "Beijing",
+        "Brasília",
+        "Johannesburg",
+        "New Delhi"
+      ],
+      "solutions": [
+        3
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Which former Kathmandu mayor became Nepal’s prime minister in 2026?",
+      "category": "World Events",
+      "answers": [
+        "Balendra Shah",
+        "K. P. Sharma Oli",
+        "Pushpa Kamal Dahal",
+        "Sher Bahadur Deuba"
+      ],
+      "solutions": [
+        0
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Which country suffered devastating floods after a glacial collapse near Tibet in August 2026?",
+      "category": "World Events",
+      "answers": [
+        "Bhutan",
+        "Nepal",
+        "Pakistan",
+        "Myanmar"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Which newspaper won the 2026 Pulitzer Prize for Public Service?",
+      "category": "Journalism",
+      "answers": [
+        "The New York Times",
+        "The Washington Post",
+        "The Wall Street Journal",
+        "Chicago Tribune"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Which news agency won the 2026 Pulitzer Prize for Beat Reporting for coverage of Meta?",
+      "category": "Journalism",
+      "answers": [
+        "Bloomberg",
+        "Associated Press",
+        "Reuters",
+        "Agence France-Presse"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Which spacecraft carried four astronauts around the Moon during Artemis II in 2026?",
+      "category": "Science & World News",
+      "answers": [
+        "Dragon",
+        "Orion",
+        "Starliner",
+        "Soyuz"
+      ],
+      "solutions": [
+        1
+      ],
+      "cooldown": 5,
+      "time": 30
+    },
+    {
+      "type": "single",
+      "question": "Which nation defeated Argentina in the 2026 FIFA World Cup final?",
+      "category": "World Events",
+      "answers": [
+        "France",
+        "Portugal",
+        "Spain",
+        "England"
+      ],
+      "solutions": [
+        2
+      ],
+      "cooldown": 5,
+      "time": 30
+    }
+  ]
+}
